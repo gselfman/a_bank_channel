@@ -3,10 +3,10 @@
   "source_url": "https://t.me/altynwallet/1593",
   "source_date": "2026-11-23",
   "first_seen_on": "2026-11-24",
-  "last_checked_on": "2026-11-25",
-  "last_checked_at": "2026-11-25T19:03:39+03:00",
+  "last_checked_on": "2026-12-03",
+  "last_checked_at": "2026-12-03T13:58:36+03:00",
   "status": "unread",
-  "reason": "25.11.2026: Telemoon 23.11 10:08 UTC No text; официальная лента без тела. Telemetr показывает материал про зарплату в совпадающее время 13:08 МСК, но без точного ID, не считать подтверждённым.",
+  "reason": "03.12.2026: Telemoon подтверждает дату и ID, но No text; официальная лента не показывает тело; точного соответствия в индексе не установлено.",
   "attempted_sources": [
     "https://t.me/s/altynwallet",
     "https://t.me/s/AltynWallet",
@@ -19,6 +19,12 @@
     "2026-11-25 https://t.me/altynwallet/1593",
     "2026-11-25 https://telemoon.app/channel/altynwallet/posts",
     "2026-11-25 https://telemetr.me/content/altynwallet",
-    "2026-11-25 exact-ID indexed search: 1593"
+    "2026-11-25 exact-ID indexed search: 1593",
+    "2026-12-03 https://t.me/altynwallet/1593",
+    "2026-12-03 https://t.me/altynwallet/1593?embed=1",
+    "2026-12-03 https://t.me/s/AltynWallet",
+    "2026-12-03 https://telemoon.app/channel/altynwallet/posts",
+    "2026-12-03 https://telemetr.me/content/altynwallet",
+    "2026-12-03 exact ID web search"
   ]
 }
