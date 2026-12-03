@@ -1,0 +1,20 @@
+{
+  "id": 1600,
+  "source_url": "https://t.me/altynwallet/1600",
+  "source_date": "2026-12-01",
+  "source_published_at": "2026-12-01T05:44:00Z",
+  "first_seen_on": "2026-12-03",
+  "last_checked_on": "2026-12-03",
+  "status": "reviewed",
+  "reviewed_on": "2026-12-03",
+  "decision": "published",
+  "reason": "Подготовлен и проверен ready JSON posts/pending/2026-12-03-physical-international-card.json, commit 151d43f04f9fc98450b3b42fd7880ad34407c2ad. Брендовые тарифы не перенесены. Статус published в журнале означает передачу редакционного материала в очередь, а не подтверждение публикации в Telegram.",
+  "attempted_sources": [
+    "https://t.me/s/AltynWallet",
+    "https://telemoon.app/channel/altynwallet/posts",
+    "https://telemetr.me/content/altynwallet",
+    "https://a-bank.ru/",
+    "https://altyn.one/"
+  ],
+  "verification": "Текст официальной ленты совпадает с записью Telemoon по содержанию и ID."
+}
