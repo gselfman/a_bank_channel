@@ -3,10 +3,10 @@
   "source_url": "https://t.me/altynwallet/1578",
   "source_date": "2026-11-10",
   "first_seen_on": "2026-11-24",
-  "last_checked_on": "2026-11-25",
-  "last_checked_at": "2026-11-25T19:03:39+03:00",
+  "last_checked_on": "2026-12-03",
+  "last_checked_at": "2026-12-03T13:58:36+03:00",
   "status": "unread",
-  "reason": "25.11.2026: Telemoon /posts: 10.11 09:21 UTC, No text; прямая Telegram-страница только embed; поиск не дал точного текста.",
+  "reason": "03.12.2026: прямой URL возвращает только embed, ?embed=1 недоступен. Telemoon подтверждает ID и дату, но No text. Официальная лента, Telemetr и поиск не дали точного текста. Содержание не установлено.",
   "attempted_sources": [
     "https://t.me/s/altynwallet",
     "https://t.me/s/AltynWallet",
@@ -19,6 +19,12 @@
     "2026-11-25 https://t.me/altynwallet/1578",
     "2026-11-25 https://telemoon.app/channel/altynwallet/posts",
     "2026-11-25 https://telemetr.me/content/altynwallet",
-    "2026-11-25 exact-ID indexed search: 1578"
+    "2026-11-25 exact-ID indexed search: 1578",
+    "2026-12-03 https://t.me/altynwallet/1578",
+    "2026-12-03 https://t.me/altynwallet/1578?embed=1",
+    "2026-12-03 https://t.me/s/AltynWallet",
+    "2026-12-03 https://telemoon.app/channel/altynwallet/posts",
+    "2026-12-03 https://telemetr.me/content/altynwallet",
+    "2026-12-03 exact ID web search"
   ]
 }
