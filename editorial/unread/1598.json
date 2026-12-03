@@ -1,0 +1,20 @@
+{
+  "id": 1598,
+  "source_url": "https://t.me/altynwallet/1598",
+  "source_date": "2026-11-26",
+  "source_published_at": "2026-11-26T13:06:00Z",
+  "first_seen_on": "2026-12-03",
+  "last_checked_on": "2026-12-03",
+  "status": "reviewed",
+  "reviewed_on": "2026-12-03",
+  "decision": "filtered",
+  "reason": "Брендовая скидка на выпуск карты, истекла 27 ноября; не наследуется.",
+  "attempted_sources": [
+    "https://t.me/s/AltynWallet",
+    "https://telemoon.app/channel/altynwallet/posts",
+    "https://telemetr.me/content/altynwallet",
+    "https://a-bank.ru/",
+    "https://altyn.one/"
+  ],
+  "verification": "Текст официальной ленты совпадает с записью Telemoon по содержанию и ID."
+}
