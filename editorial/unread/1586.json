@@ -3,10 +3,10 @@
   "source_url": "https://t.me/altynwallet/1586",
   "source_date": "2026-11-17",
   "first_seen_on": "2026-11-24",
-  "last_checked_on": "2026-11-25",
-  "last_checked_at": "2026-11-25T19:03:39+03:00",
+  "last_checked_on": "2026-12-03",
+  "last_checked_at": "2026-12-03T13:58:36+03:00",
   "status": "unread",
-  "reason": "25.11.2026: Точная подпись «Айсберг возможностей» и 17.11 10:56 UTC в официальной ленте/Telemoon; содержимое иллюстрации не доступно; не угадывать.",
+  "reason": "03.12.2026: Подпись к фото прочитана, но содержание самого изображения не доступно; точного описания в зеркалах нет.",
   "attempted_sources": [
     "https://t.me/s/altynwallet",
     "https://t.me/s/AltynWallet",
@@ -19,6 +19,12 @@
     "2026-11-25 https://t.me/altynwallet/1586",
     "2026-11-25 https://telemoon.app/channel/altynwallet/posts",
     "2026-11-25 https://telemetr.me/content/altynwallet",
-    "2026-11-25 exact-ID indexed search: 1586"
+    "2026-11-25 exact-ID indexed search: 1586",
+    "2026-12-03 https://t.me/altynwallet/1586",
+    "2026-12-03 https://t.me/altynwallet/1586?embed=1",
+    "2026-12-03 https://t.me/s/AltynWallet",
+    "2026-12-03 https://telemoon.app/channel/altynwallet/posts",
+    "2026-12-03 https://telemetr.me/content/altynwallet",
+    "2026-12-03 exact ID web search"
   ]
 }
