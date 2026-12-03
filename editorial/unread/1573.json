@@ -2,9 +2,9 @@
   "id": 1573,
   "source_url": "https://t.me/altynwallet/1573",
   "first_seen_on": "2026-11-05",
-  "last_checked_on": "2026-11-24",
+  "last_checked_on": "2026-12-03",
   "status": "unread",
-  "reason": "24.11.2026: Telemoon /posts подтверждает точный ID 1573, дату 05.11.2026 09:00 UTC, но показывает No text. Прямая страница Telegram, вариант /s/ и TG.ME недоступны; официальная лента больше не содержит этот ID в текущем окне. Telemetr и поиск не дали текста с точным ID. Содержание не установлено. Не переносить соседние сообщения.",
+  "reason": "03.12.2026: прямой URL возвращает только embed, ?embed=1 недоступен. Telemoon подтверждает ID и дату, но No text. Официальная лента, Telemetr и поиск не дали точного текста. Содержание не установлено.",
   "attempted_sources": [
     "https://t.me/s/altynwallet",
     "https://t.me/altynwallet/1573",
@@ -65,8 +65,14 @@
     "2026-11-24 https://telemoon.app/channel/altynwallet",
     "2026-11-24 Web search: exact URL/ID 1573 and related channel text",
     "2026-11-24 https://tg.me/altynwallet/1573",
-    "2026-11-24 https://t.me/s/AltynWallet/1573"
+    "2026-11-24 https://t.me/s/AltynWallet/1573",
+    "2026-12-03 https://t.me/altynwallet/1573",
+    "2026-12-03 https://t.me/altynwallet/1573?embed=1",
+    "2026-12-03 https://t.me/s/AltynWallet",
+    "2026-12-03 https://telemoon.app/channel/altynwallet/posts",
+    "2026-12-03 https://telemetr.me/content/altynwallet",
+    "2026-12-03 exact ID web search"
   ],
-  "last_checked_at": "2026-11-24T19:01:01+03:00",
+  "last_checked_at": "2026-12-03T13:58:36+03:00",
   "possible_related_unverified_material": "Telemetr includes 11.11 shopping content dated Nov 5 12:00. Official ID 1573 was shown Nov 5 09:00 Moscow, but no direct ID link connects the texts. Not verified."
 }
